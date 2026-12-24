@@ -39,7 +39,9 @@ With Renaud Coulomb.
 
 <div class="paper-links">
 
+::: {.content-hidden}
 [Current WP](files/papers/Commitment_WP.pdf){.btn .btn-primary .btn-sm target="_blank"}
+:::
 
 </div>
 <details>

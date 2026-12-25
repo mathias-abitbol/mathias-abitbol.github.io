@@ -8,8 +8,6 @@ about:
   image-shape: round
   image-width: 12em
   links:
-    - text: CV
-      href: files/CV.pdf
     - text: Google Scholar
       href: https://scholar.google.com/citations?user=iJlQGsEAAAAJ&hl=en
     - text: ORCID

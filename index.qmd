@@ -20,7 +20,7 @@ about:
 
 ::: {.home-bio}
 
-I am a PhD student and economic researcher affiliated to the CEDP Lab at Ecole des Mines, to the Farhi Innovation Lab at Collège de France and to the Ecole normale supérieure - PSL. My research focuses on the economics of the energy transition, at the intersection of environmental and energy economics, technological change, and corporate transformation.
+I am a PhD student and economic researcher affiliated to the CEDP Lab at Ecole des Mines - PSL, to the Farhi Innovation Lab at Collège de France and to the Ecole normale supérieure - PSL. My research focuses on the economics of the energy transition, at the intersection of environmental and energy economics, technological change, and corporate transformation.
 
 I was trained at the École normale supérieure, the Paris School of Economics, and HEC Paris. I worked on the EU Carbon Markets at the French Ministry of Economy, on residential energy efficiency and energy taxation at EDF, and on fossil-energy markets and stranded assets at Mines Paris. Finally, I worked close to Veolia Water and Purecontrol to study the implementation of AI on industrial facilities. I currently work at the Ministry of Economy where I work on policy evaluation and advisory matters.
 
@@ -47,8 +47,8 @@ energy use, production decisions, and decarbonization strategies. I also want to
 
 ## Contact
 
-Institution: Ecole normale supérieure - PSL
+Institution: PSL University
 
 Department of Economics
 
-Email: mathias.abitbol[at]ens[dot]fr
+Email: mathias27.abitbol[at]gmail[dot]com

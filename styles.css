@@ -30,19 +30,68 @@ h2 {
   max-width: 760px;
 }
 
+/* Encadré dépliant des abstracts */
 details {
   margin-top: 0.8rem;
   margin-bottom: 1.8rem;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  background-color: #f8f9fa;
+  overflow: hidden;
 }
 
 details p {
+  margin: 0;
+  padding: 0.75rem 1rem 0.9rem;
   font-size: 0.75rem;
   line-height: 1.45;
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
   cursor: pointer;
+  font-size: 0.9rem;
   font-weight: 600;
+  list-style: none;
+  transition: background-color 0.15s ease;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.2rem;
+  border-right: 2px solid #4582ec;
+  border-bottom: 2px solid #4582ec;
+  transform: translateY(-0.12rem) rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+summary:hover {
+  background-color: #eef3fd;
+}
+
+summary:focus-visible {
+  outline: 2px solid #4582ec;
+  outline-offset: -2px;
+}
+
+details[open] > summary {
+  border-bottom: 1px solid #dee2e6;
+}
+
+details[open] > summary::after {
+  transform: translateY(0.1rem) rotate(-135deg);
 }
 
 .paper-authors {
